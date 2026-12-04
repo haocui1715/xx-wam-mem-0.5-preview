@@ -1,0 +1,7 @@
+Wrote 1 policy tables (126 filled cells, 1 in overview, 1 complete) to results/RoboDojo/_summary.md
+Result/video check: 162 latest timestamp folders, 0 mismatches
+All records have head, left_wrist, and right_wrist videos.
+All 162 JSON and 18,900 MP4 files in the release reference the original source inodes. The published result directories use ckpt_name=s020000.
+Seed 0: overall SR 34.05%, overall score 40.31
+Seed 1: overall SR 33.45%, overall score 39.86
+Seed 2: overall SR 34.08%, overall score 40.77

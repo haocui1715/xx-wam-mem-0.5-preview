@@ -1,0 +1,26 @@
+Verified weights/checkpoints/RynnBrain-8B/added_tokens.json
+Verified weights/checkpoints/RynnBrain-8B/chat_template.jinja
+Verified weights/checkpoints/RynnBrain-8B/config.json
+Verified weights/checkpoints/RynnBrain-8B/generation_config.json
+Verified weights/checkpoints/RynnBrain-8B/merges.txt
+Verified weights/checkpoints/RynnBrain-8B/model-00001-of-00004.safetensors
+Verified weights/checkpoints/RynnBrain-8B/model-00002-of-00004.safetensors
+Verified weights/checkpoints/RynnBrain-8B/model-00003-of-00004.safetensors
+Verified weights/checkpoints/RynnBrain-8B/model-00004-of-00004.safetensors
+Verified weights/checkpoints/RynnBrain-8B/model.safetensors.index.json
+Verified weights/checkpoints/RynnBrain-8B/preprocessor_config.json
+Verified weights/checkpoints/RynnBrain-8B/special_tokens_map.json
+Verified weights/checkpoints/RynnBrain-8B/tokenizer.json
+Verified weights/checkpoints/RynnBrain-8B/tokenizer_config.json
+Verified weights/checkpoints/RynnBrain-8B/video_preprocessor_config.json
+Verified weights/checkpoints/RynnBrain-8B/vocab.json
+Verified weights/checkpoints/Wan2.1-I2V-14B-480P/LICENSE.txt
+Verified weights/checkpoints/Wan2.1-I2V-14B-480P/Wan2.1_VAE.pth
+Verified weights/checkpoints/Wan2.1-I2V-14B-480P/config.json
+Verified weights/checkpoints/Wan2.1-I2V-14B-480P/models_clip_open-clip-xlm-roberta-large-vit-huge-14.pth
+Verified weights/robodojo_joint_xx_open_rynnbrain_20K_44nodes_261123_s020000/action_expert.pt
+Verified weights/robodojo_joint_xx_open_rynnbrain_20K_44nodes_261123_s020000/action_grounding.pt
+Verified weights/robodojo_joint_xx_open_rynnbrain_20K_44nodes_261123_s020000/dataset_stats.json
+Verified weights/robodojo_joint_xx_open_rynnbrain_20K_44nodes_261123_s020000/manifest.json
+Verified 24 files at haocui/xx-wam-mem-0.5-preview@22b36d80aa5f439b79381b9b4875c908bd7ee80b
+The original evaluated model exports and normalization statistics match the verified public objects byte for byte. Both manifests identify training step 20000 and the same inference settings.

@@ -1,0 +1,10 @@
+EVAL_ENV_TYPE=debug DEBUG_OBS_ENCODED=1
+Evaluation command: bash eval.sh RoboDojo stack_bowls s020000 arx_x5 ee 0 2 2 POLICY_ENV CLIENT_ENV
+Online RynnBrain-8B encoder on CPU (BF16), evaluated policy on CUDA.
+[CONNECTED] websocket policy server connected: ws://localhost:52275
+10 episodes completed. The client reached its 20-step limit in all 10.
+[TestEnv] Action Step: 19 / 20 (step_limit)
+[TestEnv] Check Episode End: True
+[TestEnv] Check Episode End: True
+[TestEnv] Episode finished
+[MAIN] eval finished

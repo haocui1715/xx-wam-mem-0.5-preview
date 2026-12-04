@@ -1,0 +1,7 @@
+test_ee_history_on_a_simulator_without_declared_action_type (test_deploy.DeploymentTest) ... ok
+test_explicit_conflicting_action_space_fails_before_execution (test_deploy.DeploymentTest) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.002s
+
+OK

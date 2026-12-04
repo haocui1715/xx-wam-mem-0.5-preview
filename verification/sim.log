@@ -1,0 +1,8 @@
+Independent local RoboDojo simulation replay
+Policy: EffectWAM Large (s020000), Online RynnBrain BF16, NVIDIA A40.
+Simulator: RoboDojo/Isaac Sim on a separate NVIDIA GeForce RTX 4090 host over WebSocket.
+EVAL_ENV_TYPE=sim EVAL_NUM=native, stack_bowls, seed 0, arx_x5, action_type=ee.
+Completed all 25 native layouts of the standard task variant. Success: 23/25 (92.00%). Score: 93.20.
+All 75 head and wrist videos matched the episode records and passed ffprobe.
+Automatically abandoned layouts: 0. Runtime restarts: 0.
+The result JSON is verification/sim-result.json. This replay is separate from the 6,300-episode submission archive.

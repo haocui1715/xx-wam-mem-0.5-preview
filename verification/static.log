@@ -1,0 +1,5 @@
+Verified the 245-file pinned RoboDojo runtime manifest, including its deployment adapter and runtime patches.
+Shell syntax, Python compilation and git diff whitespace checks passed.
+All required deploy.yml fields, official EE16 packing order, and explicit checkpoint resolution verified.
+Two regression tests passed, including online observation history and missing/conflicting action types.
+Offline conversion and training CLI entry points and training recipe configuration were checked.

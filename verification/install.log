@@ -1,0 +1,11 @@
+Ran the released install.sh in a newly created Python venv with include-system-site-packages = false.
+Python 3.10.21 | torch 2.11.0+cu128 | torchvision 0.26.0+cu128
+RynnBrain Transformers 4.57.6 | tokenizers 0.22.2
+CUDA available. Qwen3VLForConditionalGeneration and get_model imported successfully.
+No broken requirements found.
+Cold start from the isolated environment: encoded-observation debug eval completed all 10 episodes with the released checkpoint.
+[TestEnv] Action Step: 19 / 20 (step_limit)
+[TestEnv] Check Episode End: True
+[TestEnv] Check Episode End: True
+[TestEnv] Episode finished
+[MAIN] eval finished
