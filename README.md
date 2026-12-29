@@ -1,6 +1,8 @@
 # EffectWAM Large (s020000) · RoboDojo Sim
 
-本仓库发布 EffectWAM Large 在 RoboDojo Sim 上的本地评测材料。使用同一份 `s020000` 权重完成 42 个任务、3 组环境 seed，共 6,300 个回合。按官方脚本汇总，平均成功率为 **33.86% ± 0.29 个百分点**，平均得分为 **40.31 ± 0.37**。[逐任务成绩](results/RoboDojo/_summary.md) · [评测权重](https://huggingface.co/haocui/xx-wam-mem-0.5-preview/tree/22b36d80aa5f439b79381b9b4875c908bd7ee80b)
+EffectWAM Large（`s020000`）在 [RoboDojo 官方仿真评测](https://robodojo-benchmark.com/leaderboard#robodojo)中以 **EffectWAM-Preview** 上榜，XPolicyLab 策略名为 `XX_WAM_MEM`。评测覆盖五大能力维度、42 项任务、3 个随机种子，共 6,300 个回合。五个维度等权平均后的官方成绩为 **Overall SR（41.97 ± 0.22）%，Overall Score 47.45 ± 0.14**。
+
+本仓库的[逐任务汇总](results/RoboDojo/_summary.md)、逐回合记录和视频均来自本地评测。[评测权重](https://huggingface.co/haocui/xx-wam-mem-0.5-preview/tree/22b36d80aa5f439b79381b9b4875c908bd7ee80b)
 
 ## 完整结果与视频
 
