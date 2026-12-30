@@ -1,12 +1,12 @@
 diff --git a/policy/XX_WAM_MEM/README.md b/policy/XX_WAM_MEM/README.md
 new file mode 100644
-index 0000000..d30bb91
+index 0000000..d854440
 --- /dev/null
 +++ b/policy/XX_WAM_MEM/README.md
 @@ -0,0 +1,78 @@
 +# EffectWAM Large (s020000)
 +
-+**Contributor** — iFLYTEK and LindenBot · **Paper** — [EffectWAM](https://arxiv.org/abs/2611.32053) · **Model** — [pinned Hugging Face release](https://huggingface.co/haocui/xx-wam-mem-0.5-preview/tree/22b36d80aa5f439b79381b9b4875c908bd7ee80b)
++**Contributor** — iFLYTEK and LindenBot · **Paper** — [EffectWAM](https://arxiv.org/abs/2611.32053) · **Model** — [pinned Hugging Face release](https://huggingface.co/haocui/xx-wam-mem-0.5-preview/tree/6791123ac4ba235b2340b3918ff0aed35a69cec7/weights/robodojo_release_20K_44nodes_261123_s020000)
 +
 +EffectWAM is a 26.7B world-action model with a vision-language encoder. RynnBrain-8B encodes the first head-camera observation and instruction online on CPU. The action policy uses the current three RGB views, EE16 state and episode history to generate actions. The XPolicyLab name is `XX_WAM_MEM`. The submission package includes the model and training source under `upstream/`.
 +
@@ -87,7 +87,7 @@ new file mode 100644
 index 0000000..e69de29
 diff --git a/policy/XX_WAM_MEM/assets/download.py b/policy/XX_WAM_MEM/assets/download.py
 new file mode 100644
-index 0000000..d1e1a4a
+index 0000000..c0953f7
 --- /dev/null
 +++ b/policy/XX_WAM_MEM/assets/download.py
 @@ -0,0 +1,40 @@
@@ -100,7 +100,7 @@ index 0000000..d1e1a4a
 +from huggingface_hub import hf_hub_download
 +
 +REPO = "haocui/xx-wam-mem-0.5-preview"
-+REVISION = "22b36d80aa5f439b79381b9b4875c908bd7ee80b"
++REVISION = "6791123ac4ba235b2340b3918ff0aed35a69cec7"
 +
 +
 +def matches(path, oid):
@@ -133,10 +133,10 @@ index 0000000..d1e1a4a
 +    main(Path(sys.argv[1]).expanduser().resolve())
 diff --git a/policy/XX_WAM_MEM/assets/hub-files.json b/policy/XX_WAM_MEM/assets/hub-files.json
 new file mode 100644
-index 0000000..51685e4
+index 0000000..88e4156
 --- /dev/null
 +++ b/policy/XX_WAM_MEM/assets/hub-files.json
-@@ -0,0 +1,26 @@
+@@ -0,0 +1,27 @@
 +{
 +  "weights/checkpoints/RynnBrain-8B/added_tokens.json": "b54f9135e44c1e81047e8d05cb027af8bc039eed",
 +  "weights/checkpoints/RynnBrain-8B/chat_template.jinja": "124386803f142761528f710e77ae483f5f8c4fc4",
@@ -158,10 +158,11 @@ index 0000000..51685e4
 +  "weights/checkpoints/Wan2.1-I2V-14B-480P/Wan2.1_VAE.pth": "38071ab59bd94681c686fa51d75a1968f64e470262043be31f7a094e442fd981",
 +  "weights/checkpoints/Wan2.1-I2V-14B-480P/config.json": "f5a12b285ec9c2497cafc4a4443fc6ba61b1a30b",
 +  "weights/checkpoints/Wan2.1-I2V-14B-480P/models_clip_open-clip-xlm-roberta-large-vit-huge-14.pth": "628c9998b613391f193eb67ff68da9667d75f492911e4eb3decf23460a158c38",
-+  "weights/robodojo_joint_xx_open_rynnbrain_20K_44nodes_261123_s020000/action_expert.pt": "a0450054b1719b8f187ec2550b3c41b638a99834edf9c0560d497ab78f04b084",
-+  "weights/robodojo_joint_xx_open_rynnbrain_20K_44nodes_261123_s020000/action_grounding.pt": "e0c020bc964de5695634fd9f913813c52eaa1ff157d6507e9c7ce6f96ff8e0b6",
-+  "weights/robodojo_joint_xx_open_rynnbrain_20K_44nodes_261123_s020000/dataset_stats.json": "53027727e6b22c1817fe861b6a91c434d8d8473d",
-+  "weights/robodojo_joint_xx_open_rynnbrain_20K_44nodes_261123_s020000/manifest.json": "0e8cb218b43b93385ec4c26fa94d79afd82d2224"
++  "weights/robodojo_release_20K_44nodes_261123_s020000/action_expert.pt": "8a817bcb47c5a358709d0d460dcb18f514ed85b27187895715c9b1367fdb99d1",
++  "weights/robodojo_release_20K_44nodes_261123_s020000/action_grounding.pt": "2efbd675182b8df6ac4d63b0105e8d782988b9991fecb3b27b8e664e389665bc",
++  "weights/robodojo_release_20K_44nodes_261123_s020000/config.yaml": "e289a8ffd2ab524362874d6e87e6f3dfbfb9bee0",
++  "weights/robodojo_release_20K_44nodes_261123_s020000/dataset_stats.json": "53027727e6b22c1817fe861b6a91c434d8d8473d",
++  "weights/robodojo_release_20K_44nodes_261123_s020000/manifest.json": "0e8cb218b43b93385ec4c26fa94d79afd82d2224"
 +}
 diff --git a/policy/XX_WAM_MEM/deploy.py b/policy/XX_WAM_MEM/deploy.py
 new file mode 100644
@@ -642,7 +643,7 @@ index 0000000..6c6e32c
 +            self.model.reset()
 diff --git a/policy/XX_WAM_MEM/paths.sh b/policy/XX_WAM_MEM/paths.sh
 new file mode 100755
-index 0000000..1ee5041
+index 0000000..061fcdc
 --- /dev/null
 +++ b/policy/XX_WAM_MEM/paths.sh
 @@ -0,0 +1,13 @@
@@ -657,7 +658,7 @@ index 0000000..1ee5041
 +    source_root="${EFFECTWAM_SOURCE:-$project_dir}"
 +fi
 +asset_root="${EFFECTWAM_ASSETS:-$policy_dir/checkpoints/s020000}"
-+bundle="$asset_root/weights/robodojo_joint_xx_open_rynnbrain_20K_44nodes_261123_s020000"
++bundle="$asset_root/weights/robodojo_release_20K_44nodes_261123_s020000"
 +vl_deps="${XX_WAM_MEM_RYNNBRAIN_DEPS:-$policy_dir/.venv/rynnbrain-deps}"
 diff --git a/policy/XX_WAM_MEM/process_data.sh b/policy/XX_WAM_MEM/process_data.sh
 new file mode 100755
@@ -825,13 +826,13 @@ index 0000000..b297a48
 +exec bash "$source_root/train_submit_xx_wam_rb.sh" "seed=$seed" "$@"
 diff --git a/policy/XX_WAM_MEM/upstream/README.md b/policy/XX_WAM_MEM/upstream/README.md
 new file mode 100644
-index 0000000..ef33a5d
+index 0000000..a3fcd03
 --- /dev/null
 +++ b/policy/XX_WAM_MEM/upstream/README.md
 @@ -0,0 +1,78 @@
 +# EffectWAM Large (s020000)
 +
-+**Contributor** — iFLYTEK and LindenBot · **Paper** — [EffectWAM](https://arxiv.org/abs/2611.32053) · **Model** — [pinned Hugging Face release](https://huggingface.co/haocui/xx-wam-mem-0.5-preview/tree/22b36d80aa5f439b79381b9b4875c908bd7ee80b)
++**Contributor** — iFLYTEK and LindenBot · **Paper** — [EffectWAM](https://arxiv.org/abs/2611.32053) · **Model** — [pinned Hugging Face release](https://huggingface.co/haocui/xx-wam-mem-0.5-preview/tree/6791123ac4ba235b2340b3918ff0aed35a69cec7/weights/robodojo_release_20K_44nodes_261123_s020000)
 +
 +EffectWAM is a 26.7B world-action model with a vision-language encoder. RynnBrain-8B encodes the first head-camera observation and instruction online on CPU. The action policy uses the current three RGB views, EE16 state and episode history to generate actions. The XPolicyLab name is `XX_WAM_MEM`. The submission package includes the model and training source under `upstream/`.
 +
@@ -8931,24 +8932,18 @@ index 0000000..777384b
 +    return instructions
 diff --git a/policy/XX_WAM_MEM/upstream/src/xx_wam_mem/datasets/lerobot/lerobot/__init__.py b/policy/XX_WAM_MEM/upstream/src/xx_wam_mem/datasets/lerobot/lerobot/__init__.py
 new file mode 100644
-index 0000000000000000000000000000000000000000..8b137891791fe96927ad78e64b0aad7bded08bdc
-GIT binary patch
-literal 1
-Icmd-A000XB3jhEB
-
-literal 0
-HcmV?d00001
-
+index 0000000..8b13789
+--- /dev/null
++++ b/policy/XX_WAM_MEM/upstream/src/xx_wam_mem/datasets/lerobot/lerobot/__init__.py
+@@ -0,0 +1 @@
++
 diff --git a/policy/XX_WAM_MEM/upstream/src/xx_wam_mem/datasets/lerobot/lerobot/datasets/__init__.py b/policy/XX_WAM_MEM/upstream/src/xx_wam_mem/datasets/lerobot/lerobot/datasets/__init__.py
 new file mode 100644
-index 0000000000000000000000000000000000000000..8b137891791fe96927ad78e64b0aad7bded08bdc
-GIT binary patch
-literal 1
-Icmd-A000XB3jhEB
-
-literal 0
-HcmV?d00001
-
+index 0000000..8b13789
+--- /dev/null
++++ b/policy/XX_WAM_MEM/upstream/src/xx_wam_mem/datasets/lerobot/lerobot/datasets/__init__.py
+@@ -0,0 +1 @@
++
 diff --git a/policy/XX_WAM_MEM/upstream/src/xx_wam_mem/datasets/lerobot/lerobot/datasets/compute_stats.py b/policy/XX_WAM_MEM/upstream/src/xx_wam_mem/datasets/lerobot/lerobot/datasets/compute_stats.py
 new file mode 100644
 index 0000000..df26818

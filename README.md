@@ -2,7 +2,7 @@
 
 EffectWAM Large（`s020000`）在 [RoboDojo 官方仿真评测](https://robodojo-benchmark.com/leaderboard#robodojo)中以 **EffectWAM-Preview** 上榜，XPolicyLab 策略名为 `XX_WAM_MEM`。评测覆盖五大能力维度、42 项任务、3 个随机种子，共 6,300 个回合。五个维度等权平均后的官方成绩为 **Overall SR（41.97 ± 0.22）%，Overall Score 47.45 ± 0.14**。
 
-本仓库的[逐任务汇总](results/RoboDojo/_summary.md)、逐回合记录和视频均来自本地评测。[评测权重](https://huggingface.co/haocui/xx-wam-mem-0.5-preview/tree/22b36d80aa5f439b79381b9b4875c908bd7ee80b)
+本仓库的[逐任务汇总](results/RoboDojo/_summary.md)、逐回合记录和视频均来自本地评测。[评测权重](https://huggingface.co/haocui/xx-wam-mem-0.5-preview/tree/6791123ac4ba235b2340b3918ff0aed35a69cec7/weights/robodojo_release_20K_44nodes_261123_s020000)
 
 ## 完整结果与视频
 

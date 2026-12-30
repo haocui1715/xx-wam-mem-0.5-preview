@@ -12,7 +12,7 @@ EffectWAM Large is a 26.7B world-action model from iFLYTEK and LindenBot. For Ro
 
 ## Release and evaluation
 
-The release is pinned at Hub revision `22b36d80aa5f439b79381b9b4875c908bd7ee80b`. The XPolicyLab adapter is `policy/XX_WAM_MEM`. Run its `install.sh` and `download_checkpoint.sh` as described in the adapter README. The download includes the two policy exports, dataset statistics, the model manifest, Wan inference assets and RynnBrain.
+The [release](https://huggingface.co/haocui/xx-wam-mem-0.5-preview/tree/6791123ac4ba235b2340b3918ff0aed35a69cec7/weights/robodojo_release_20K_44nodes_261123_s020000) is pinned at Hub revision `6791123ac4ba235b2340b3918ff0aed35a69cec7`. The XPolicyLab adapter is `policy/XX_WAM_MEM`. Run its `install.sh` and `download_checkpoint.sh` as described in the adapter README. The 25 downloaded files include the two policy exports, configuration, dataset statistics, the model manifest, Wan inference assets and RynnBrain.
 
 | Environment seed | Overall SR (%) | Overall Score |
 |---|---:|---:|

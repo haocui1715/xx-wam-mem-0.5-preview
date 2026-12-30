@@ -33,7 +33,7 @@
 
 ## Checkpoint
 
-From `policy/XX_WAM_MEM/` in the policy environment, run the following. The downloader verifies 24 files against revision `22b36d80aa5f439b79381b9b4875c908bd7ee80b`, including the action expert, grounding export, normalization statistics, Wan deployment assets, and RynnBrain. [Hugging Face release](https://huggingface.co/haocui/xx-wam-mem-0.5-preview/tree/22b36d80aa5f439b79381b9b4875c908bd7ee80b)
+From `policy/XX_WAM_MEM/` in the policy environment, run the following. The downloader verifies 25 files against revision `6791123ac4ba235b2340b3918ff0aed35a69cec7`, including the action expert, grounding export, configuration, normalization statistics, model manifest, Wan deployment assets, and RynnBrain. [Hugging Face release](https://huggingface.co/haocui/xx-wam-mem-0.5-preview/tree/6791123ac4ba235b2340b3918ff0aed35a69cec7/weights/robodojo_release_20K_44nodes_261123_s020000)
 
 ```bash
 export EFFECTWAM_ASSETS="$PWD/checkpoints/s020000"
